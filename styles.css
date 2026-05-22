@@ -1,0 +1,93 @@
+*{
+    font-family:'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    margin: 44px 0 144px 76px;
+}
+.link-header{
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 30px;
+    color:black;
+    cursor: pointer;
+}
+
+.link-header[type="button"] {
+    background-color: #7B2CBF;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 60px;
+}
+.button-header{
+    background-color: rgb(43, 226, 125);
+    color: rgb(255, 255, 255);
+    border-radius: 30.5px;
+    width: 130px;
+    height: 52px;;
+    cursor: pointer;
+}
+
+.container {
+    display: flex;
+    align-items: flex-start;
+    gap: 60px;
+    margin-left: 76px;
+}
+.button-main{
+    background-color: wheat;
+    border-radius: 5.5px;
+    font-size: 20px;
+    padding: 15px 50px;
+    cursor: pointer;
+    border: none;
+    width: fit-content;
+}
+.logo-section {
+    flex-shrink: 0;
+}
+
+.logo-img{
+    width: 400px;
+    height: 300px;
+    display: block;
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+h1{
+    font-weight: 500;
+    font-size: 80px;
+    line-height: 100px;
+    color: black;
+    margin: 0;
+}
+
+
+
+h2{
+    font-weight: 300;
+    font-size: 48px;
+    line-height: 71px;
+    color: black;
+    margin: 0;
+}
+p{
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 40px;
+    color: black;
+    width: 515px;
+    margin-bottom: 30px;
+    font-family: 'Montserrat', sans-serif;
+}
